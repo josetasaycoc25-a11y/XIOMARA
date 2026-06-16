@@ -1,0 +1,12 @@
+MÚSICA
+
+Por derechos de autor no se incluye una canción comercial dentro del ZIP.
+Canción recomendada para esta ocasión: Ariana Grande ft. Mac Miller - The Way.
+
+OPCIÓN 1 - Para que suene dentro del programa:
+1. Coloca aquí tu archivo MP3 legal.
+2. Renómbralo exactamente como: musica.mp3
+3. Abre index.html y presiona el botón Música.
+
+OPCIÓN 2 - Sin subir MP3:
+Dentro del programa hay un botón de melodía romántica generada por el navegador.

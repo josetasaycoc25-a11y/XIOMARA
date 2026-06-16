@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>José & Xiomara | Feliz 16 meses</title>
+  <meta name="description" content="Sorpresa romántica de José para Xiomara por sus 16 meses juntos." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="loader" id="loader">
+    <div class="loader-card">
+      <div class="loader-heart">💜</div>
+      <h1>Preparando tu sorpresa...</h1>
+      <p>Para Xiomara, de José</p>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <audio id="musica" loop preload="auto">
+    <source src="assets/audio/musica.mp3" type="audio/mpeg" />
+  </audio>
+
+  <div class="bg-orbs">
+    <span></span><span></span><span></span><span></span>
+  </div>
+  <div class="hearts-layer" id="heartsLayer"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio">
+      <span class="logo">💜</span>
+      <span>José & Xiomara</span>
+    </a>
+
+    <nav class="nav">
+      <a href="#historia">16 meses</a>
+      <a href="#recuerdos">Recuerdos</a>
+      <a href="#cancion">Canción</a>
+      <a href="#carta">Carta</a>
+      <a href="#secretos">Secretos</a>
+      <a href="#promesas">Promesas</a>
+    </nav>
+
+    <button class="music-btn" id="musicBtn" type="button">
+      <span>♫</span>
+      Música
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <div class="mini-badge">✨ Feliz 16 meses, my love ✨</div>
+        <h1>
+          Feliz <br />
+          <span>Mi Niña</span>
+        </h1>
+        <p class="dedicatoria">Para Xiomara, de José</p>
+        <p class="hero-text">
+          Este detalle es para agradecerte por todo lo que haces por mí, para pedirte perdón cuando no he sabido darte más,
+          y para recordarte que mi amor por ti sigue creciendo cada día.
+        </p>
+
+        <div class="hero-actions">
+          <a class="primary" href="#carta">Abrir mi carta 💌</a>
+          <button class="secondary" id="surpriseBtn" type="button">Lluvia de amor 💜</button>
+        </div>
+
+        <div class="date-card">
+          <span>📅</span>
+          <div>
+            <small>Nuestra fecha</small>
+            <strong>17 de febrero de 2025</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="main-photo tilt">
+          <img src="assets/fotos/foto_04.jpg" alt="José y Xiomara" />
+          <span class="bow">🎀</span>
+          <span class="sticker">mi paz y mi destello</span>
+        </div>
+
+        <div class="mini-stack">
+          <img src="assets/fotos/foto_07.jpg" alt="Recuerdo juntos" />
+          <img src="assets/fotos/foto_01.jpg" alt="Recuerdo juntos" />
+          <img src="assets/fotos/foto_11.jpg" alt="Recuerdo juntos" />
+        </div>
+      </div>
+    </section>
+
+    <section class="counter-section" id="historia">
+      <div class="section-title">
+        <span>⏳</span>
+        <div>
+          <h2>Nuestros 16 meses juntos</h2>
+          <p>Desde el 17 de febrero de 2025, cada día contigo cuenta.</p>
+        </div>
+      </div>
+
+      <div class="anniversary-card">
+        <div>
+          <small>Hoy celebramos</small>
+          <strong>1 año y 4 meses</strong>
+        </div>
+        <div>
+          <small>También son</small>
+          <strong>16 meses de historia</strong>
+        </div>
+      </div>
+
+      <div class="counter-grid" id="counterGrid">
+        <div class="counter-card"><strong id="years">0</strong><span>años</span></div>
+        <div class="counter-card"><strong id="months">0</strong><span>meses</span></div>
+        <div class="counter-card"><strong id="days">0</strong><span>días</span></div>
+        <div class="counter-card"><strong id="hours">0</strong><span>horas</span></div>
+        <div class="counter-card"><strong id="minutes">0</strong><span>minutos</span></div>
+        <div class="counter-card"><strong id="seconds">0</strong><span>segundos</span></div>
+      </div>
+    </section>
+
+    <section class="love-reasons">
+      <article class="glass-card">
+        <h2>Por qué te amo 💗</h2>
+        <ul>
+          <li><span>💜</span> Porque tienes un corazón hermoso y enorme.</li>
+          <li><span>🌷</span> Porque me haces sentir amado incluso en mis días difíciles.</li>
+          <li><span>⭐</span> Porque eres mi refugio, mi paz y mi lugar favorito.</li>
+          <li><span>🫶</span> Porque contigo quiero crecer, cuidar y construir algo bonito.</li>
+        </ul>
+      </article>
+
+      <article class="glass-card quote-card">
+        <h2>Mi frase para ti</h2>
+        <p>
+          “Llegaste a mi vida como mi tormento y mi destello; y aun así, eres la luz que más quiero cuidar.”
+        </p>
+      </article>
+    </section>
+
+    <section class="gallery-section" id="recuerdos">
+      <div class="section-title">
+        <span>📸</span>
+        <div>
+          <h2>Nuestros recuerdos</h2>
+          <p>Fotos, momentos y pedacitos de todo lo que hemos construido.</p>
+        </div>
+      </div>
+
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section class="music-section" id="cancion">
+      <div class="music-card">
+        <div class="vinyl">
+          <span>♫</span>
+        </div>
+
+        <div class="music-copy">
+          <div class="mini-badge">Canción especial para la ocasión</div>
+          <h2>Una canción que elegiré para ti</h2>
+          <p>
+            Esta parte la dejé preparada para colocar la canción que yo elija para nosotros. Quiero que cuando suene, acompañe nuestra historia, nuestras fotos y esta carta hecha con todo mi amor.
+          </p>
+
+          <div class="music-actions">
+            <button class="primary" id="softMelodyBtn" type="button">Tocar melodía romántica ✨</button>
+            <label class="secondary file-label">
+              Elegir MP3 desde mi PC
+              <input type="file" id="localMusicInput" accept="audio/*" />
+            </label>
+          </div>
+
+          <p class="music-note">
+            Para que suene en la página: colocaré mi canción en <strong>assets/audio/musica.mp3</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="timeline-section">
+      <div class="section-title">
+        <span>💞</span>
+        <div>
+          <h2>Nuestra historia en miniatura</h2>
+          <p>Lo nuestro no es perfecto, pero tiene algo especial que vale la pena cuidar todos los días.</p>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <span>17 FEB 2025</span>
+          <h3>Comenzó lo nuestro</h3>
+          <p>Desde ese día empezó una historia que hoy sigue creciendo con amor.</p>
+        </div>
+        <div class="timeline-item">
+          <span>16 MESES</span>
+          <h3>Mucho más que un número</h3>
+          <p>Son risas, aprendizajes, abrazos, perdones, miradas y momentos que nos hicieron más fuertes.</p>
+        </div>
+        <div class="timeline-item">
+          <span>HOY</span>
+          <h3>Te vuelvo a elegir</h3>
+          <p>Gracias por quedarte, por cuidarme y por ser mi niña hermosa.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="letter-section" id="carta">
+      <div class="letter-card">
+        <div class="letter-decoration">💌</div>
+        <h2>Carta para ti, Mi Niña</h2>
+        <p class="letter-subtitle">Una carta hecha de lo que siento, de lo que agradezco y de lo que prometo mejorar por nosotros.</p>
+
+        <div class="typewriter" id="letterText" aria-label="Carta romántica"></div>
+
+        <div class="letter-actions">
+          <button class="primary letter-btn" id="writeAgainBtn" type="button">Leer otra vez 💜</button>
+          <button class="secondary letter-btn" id="instantLetterBtn" type="button">Mostrar completa</button>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="secret-section" id="secretos">
+      <div class="section-title center">
+        <span>🔐</span>
+        <div>
+          <h2>Mensajitos que son solo para ti</h2>
+          <p>Toca cada tarjeta, Mi Niña.</p>
+        </div>
+      </div>
+
+      <div class="secret-grid">
+        <button class="secret-card" type="button" data-message="Gracias por quedarte conmigo incluso cuando no soy fácil de entender.">
+          <span>💜</span>
+          <strong>Mensaje 1</strong>
+          <small>Tócame</small>
+        </button>
+        <button class="secret-card" type="button" data-message="Quiero que siempre encuentres en mí un lugar seguro para descansar tu corazón.">
+          <span>🌙</span>
+          <strong>Mensaje 2</strong>
+          <small>Tócame</small>
+        </button>
+        <button class="secret-card" type="button" data-message="No quiero prometerte perfección, quiero prometerte esfuerzo, amor y ganas de mejorar.">
+          <span>✨</span>
+          <strong>Mensaje 3</strong>
+          <small>Tócame</small>
+        </button>
+        <button class="secret-card" type="button" data-message="Eres mi paz, mi alegría y la personita que quiero cuidar todos los días.">
+          <span>🫶</span>
+          <strong>Mensaje 4</strong>
+          <small>Tócame</small>
+        </button>
+      </div>
+    </section>
+
+    <section class="promises-section" id="promesas">
+      <div class="section-title center">
+        <span>🧸</span>
+        <div>
+          <h2>Mis promesas para ti</h2>
+          <p>Quiero que estas palabras se conviertan en hechos.</p>
+        </div>
+      </div>
+
+      <div class="promise-grid">
+        <div class="promise-card">Prometo escucharte con más amor.</div>
+        <div class="promise-card">Prometo cuidar tu corazón y valorar tus esfuerzos.</div>
+        <div class="promise-card">Prometo mejorar por nosotros, no solo decirlo.</div>
+        <div class="promise-card">Prometo recordarte que eres mi paz, mi alegría y mi lugar favorito.</div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="photoModal" aria-hidden="true">
+    <button class="modal-close" id="modalClose" type="button">×</button>
+    <img id="modalImg" src="" alt="Recuerdo ampliado" />
+    <p id="modalCaption"></p>
+  </div>
+
+  <div class="toast" id="toast">Te amo muchísimo, Xiomara 💜</div>
+
+  <footer>
+    Hecho con amor por José para Xiomara · Feliz 16 meses · Para siempre tú + yo 💜
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
